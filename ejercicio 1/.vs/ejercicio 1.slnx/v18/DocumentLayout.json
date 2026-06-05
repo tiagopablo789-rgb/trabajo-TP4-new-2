@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6065D8AF-FFD1-4710-B972-8F663D4B9386}|..\\ejercicio 5\\ejercicio 5.csproj|d:\\trabajos practicos taller de sofware\\trabajos taller ii\\trabajo tp4\\ejercicio 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C733601-AE16-45FD-8C85-5EE9460648AC}|..\\ejercicio4\\ejercicio4.csproj|d:\\trabajos practicos taller de sofware\\trabajos taller ii\\trabajo tp4\\ejercicio4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABF9477-5B66-47B2-A559-CDA475AC38F6}|..\\ejercicio3\\ejercicio3.csproj|d:\\trabajos practicos taller de sofware\\trabajos taller ii\\trabajo tp4\\ejercicio3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A4C2213-9443-42A6-BCA1-34003642D2C0}|..\\ejercicio2\\ejercicio2.csproj|d:\\trabajos practicos taller de sofware\\trabajos taller ii\\trabajo tp4\\ejercicio2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27084A84-8C6C-4A63-B327-EADCFB8030F6}|ejercicio 1.csproj|d:\\trabajos practicos taller de sofware\\trabajos taller ii\\trabajo tp4\\ejercicio 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27084A84-8C6C-4A63-B327-EADCFB8030F6}|ejercicio 1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio 5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejercicio 5\\Program.cs",
+              "ToolTip": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio 5\\Program.cs",
+              "RelativeToolTip": "..\\ejercicio 5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T17:38:52.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejercicio4\\Program.cs",
+              "ToolTip": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio4\\Program.cs",
+              "RelativeToolTip": "..\\ejercicio4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T17:32:13.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejercicio3\\Program.cs",
+              "ToolTip": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio3\\Program.cs",
+              "RelativeToolTip": "..\\ejercicio3\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T17:30:34.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ejercicio2\\Program.cs",
+              "ToolTip": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio2\\Program.cs",
+              "RelativeToolTip": "..\\ejercicio2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T17:28:40.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio 1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\trabajos practicos taller de sofware\\Trabajos Taller II\\trabajo TP4\\ejercicio 1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T17:25:03.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
